@@ -7,9 +7,9 @@ Praticante ativo de laboratórios práticos no **Hack The Box**, desenvolvendo u
 ---
 
 ### 🎯 Certificações & Trilhas Técnicas
+- 🔍 **HTB Certified Junior Cybersecurity Analyst (CJCA)** — *Em conclusão*
 - 🛡️ **HTB Certified Defensive Security Analyst (CDSA)** — *Em andamento*
 - ⚔️ **HTB Certified Penetration Testing Specialist (CPTS)** — *Em andamento*
-- 🔍 **HTB Certified Junior Cybersecurity Analyst (CJCA)** — *Em conclusão*
 - 📜 **Cisco Certified Support Technician (CCST) - Cybersecurity**
 - 🎓 **Hackers do Bem**
 
