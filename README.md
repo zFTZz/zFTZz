@@ -10,9 +10,8 @@ Praticante ativo de laboratórios práticos no **Hack The Box**, desenvolvendo u
 - ✅ **HTB Certified Junior Cybersecurity Associate (CJCA)** — *Certificado (Nov/2026) • [ID: HTBCERT-E9BA22334A](https://academy.hackthebox.com/achievement/badge/29c222b7-e368-11f1-8591-0affe7dfeb45)*
 - 🛡️ **HTB Certified Defensive Security Analyst (CDSA)** — *Trilha em andamento*
 - ⚔️ **HTB Certified Penetration Testing Specialist (CPTS)** — *Trilha em andamento*
-<!-- seu comentário aqui "- 📊 **Cisco NetAcad — Splunk Cybersecurity Defense Analyst** — *Em andamento*"-->
 - 🎓 **Hackers do Bem — Formação em Cibersegurança (Nível Básico)** — *Concluído*
-
+<!-- seu comentário aqui "- 📊 **Cisco NetAcad — Splunk Cybersecurity Defense Analyst** — *Em andamento*"-->
 ---
 
 ### Projetos em Destaque
